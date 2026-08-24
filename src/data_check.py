@@ -15,7 +15,7 @@ def validate_data(file_path):
 
     df = pd.read_csv(file_path)
 
-    print("Checking data...")
+    print("Starting data validation pipeline...")
 
     # Check required columns
     missing_columns = [
